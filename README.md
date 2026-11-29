@@ -1,64 +1,92 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=42D6D4&height=200&section=header&text=Mickey-04&fontSize=60&animation=twinkling&fontColor=ffffff" />
+# Hey, I'm Mickey 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=42D6D4&center=true&vCenter=true&width=500&lines=CS+Student;Networking+%26+Cybersecurity+Enthusiast;Learning+Data+Structures+%26+Algorithms;Open+to+Work" alt="Typing SVG" />
+### Computer Engineering Student | Cybersecurity & Networking Learner
 
-![Open to Work](https://img.shields.io/badge/Open%20to%20Work-42D6D4?style=for-the-badge&logo=data%3Aimage%2Fpng%3Bbase64%2C&logoColor=white)
+*Building practical skills, experimenting with code, and learning how systems work.*
 
-![Profile Views](https://komarev.com/ghpvc/?username=Mickey-04&color=42D6D4&style=flat)
-![Followers](https://img.shields.io/github/followers/Mickey-04?color=42D6D4&style=flat&label=Followers)
-
-</div>
-
-## Who I Am
-
-```typescript
-const mickey = {
-  title: "CS Student — Networking & Cybersecurity",
-  stack: ["Python", "Java", "C", "C++", "HTML", "CSS", "MySQL", "Android"],
-  currentlyLearning: ["Data Structures & Algorithms"],
-  launchedProjects: [],
-  status: "Student",
-  openTo: "Open to Work",
-};
-```
-
-## Tech Stack
-
-**Languages**
-
-![Skills](https://skillicons.dev/icons?i=python,java,c,cpp)
-
-**Frontend**
-
-![Skills](https://skillicons.dev/icons?i=html,css)
-
-**Backend / Databases / Mobile**
-
-![Skills](https://skillicons.dev/icons?i=mysql,androidstudio)
-
-## GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Mickey-04&show_icons=true&theme=nord&border_color=42D6D4&title_color=42D6D4&icon_color=42D6D4&text_color=ffffff" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mickey-04&layout=compact&theme=nord&border_color=42D6D4&title_color=42D6D4&text_color=ffffff" width="48%" />
-
-<img src="https://streak-stats.demolab.com?user=Mickey-04&theme=nord&border=42D6D4&ring=42D6D4&fire=FBB1FC" width="70%" />
-
-<img src="https://github-profile-trophy.vercel.app/?username=Mickey-04&no-frame=true&no-bg=true&theme=nord" width="90%" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Mickey-04&theme=react-dark&color=42D6D4&line=42D6D4&point=ffffff" width="95%" />
+[![GitHub](https://img.shields.io/badge/GitHub-Mickey--04-181717?style=flat&logo=github)](https://github.com/Mickey-04)
+[![Focus](https://img.shields.io/badge/Focus-Cybersecurity%20%26%20Networking-0A7B83?style=flat)](#current-focus)
+[![Python](https://img.shields.io/badge/Code-Python-3776AB?style=flat&logo=python&logoColor=white)](#tech-toolkit)
 
 </div>
+
+---
+
+## About Me
+
+I'm a third-year **Computer Engineering student** with a Diploma background in Information Technology. I'm interested in understanding how computers, networks, and software work — especially from a cybersecurity perspective.
+
+I learn by building small projects, experimenting in my own environment, reading documentation, and improving through practice.
+
+- 🎓 Computer Engineering student
+- 🛡️ Exploring cybersecurity and ethical hacking fundamentals
+- 🌐 Learning computer networking and Linux
+- 🐍 Practising Python and programming fundamentals
+- 🤖 Experimenting with local AI tools and automation
+
+## Current Focus
+
+| Area | What I'm working on |
+|---|---|
+| Cybersecurity | Security fundamentals, safe lab practice, and common tools |
+| Networking | TCP/IP, DNS, HTTP, ports, and network troubleshooting |
+| Linux | Command line, file permissions, processes, and system basics |
+| Python | Scripting, problem-solving, and project development |
+| AI tools | Local language models, speech recognition, and voice interfaces |
+
+## Tech Toolkit
+
+**Languages & web basics**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+
+**Tools & platforms**
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat&logo=kalilinux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-111111?style=flat&logo=ollama&logoColor=white)
+
+<sub>These represent technologies I've studied or experimented with; I'm continuously developing my practical skills.</sub>
+
+## Projects
+
+### 🤖 [SCOBY — Local AI Voice Assistant](https://github.com/Mickey-04/Scoby)
+A Python-based reference project exploring a local voice-assistant workflow with speech recognition, a locally hosted language model through Ollama, and text-to-speech.
+
+**Exploring:** Python · Whisper · Ollama · Speech interfaces
+
+> The public repository is a starter/reference implementation and is still being tested and improved.
+
+## Learning Roadmap
+
+- [ ] Strengthen networking fundamentals
+- [ ] Practise Linux administration and command-line workflows
+- [ ] Complete structured cybersecurity labs
+- [ ] Improve Python scripting and automation
+- [ ] Build and document more hands-on projects
+- [ ] Learn core data structures and algorithms
 
 ## Connect
 
-[![Email](https://img.shields.io/badge/Email-42D6D4?style=for-the-badge&logo=gmail&logoColor=white)](mailto:machindranathkhandare@gmail.com)
+I'm open to learning opportunities, collaborative beginner-friendly projects, and internships where I can grow my technical skills.
+
+- **GitHub:** [@Mickey-04](https://github.com/Mickey-04)
+- **Email:** [machindranathkhandare@gmail.com](mailto:machindranathkhandare@gmail.com)
+
+---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=42D6D4&height=120&section=footer&animation=twinkling" />
+*Learn. Build. Break safely. Understand. Improve.*
 
 </div>
